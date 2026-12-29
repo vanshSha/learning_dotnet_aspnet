@@ -1,0 +1,14 @@
+/Users/vansh/Downloads/FirstDotNetProject/bin/Debug/net10.0/FirstDotNetProject
+/Users/vansh/Downloads/FirstDotNetProject/bin/Debug/net10.0/FirstDotNetProject.deps.json
+/Users/vansh/Downloads/FirstDotNetProject/bin/Debug/net10.0/FirstDotNetProject.runtimeconfig.json
+/Users/vansh/Downloads/FirstDotNetProject/bin/Debug/net10.0/FirstDotNetProject.dll
+/Users/vansh/Downloads/FirstDotNetProject/bin/Debug/net10.0/FirstDotNetProject.pdb
+/Users/vansh/Downloads/FirstDotNetProject/obj/Debug/net10.0/FirstDotNetProject.GeneratedMSBuildEditorConfig.editorconfig
+/Users/vansh/Downloads/FirstDotNetProject/obj/Debug/net10.0/FirstDotNetProject.AssemblyInfoInputs.cache
+/Users/vansh/Downloads/FirstDotNetProject/obj/Debug/net10.0/FirstDotNetProject.AssemblyInfo.cs
+/Users/vansh/Downloads/FirstDotNetProject/obj/Debug/net10.0/FirstDotNetProject.csproj.CoreCompileInputs.cache
+/Users/vansh/Downloads/FirstDotNetProject/obj/Debug/net10.0/FirstDotNetProject.dll
+/Users/vansh/Downloads/FirstDotNetProject/obj/Debug/net10.0/refint/FirstDotNetProject.dll
+/Users/vansh/Downloads/FirstDotNetProject/obj/Debug/net10.0/FirstDotNetProject.pdb
+/Users/vansh/Downloads/FirstDotNetProject/obj/Debug/net10.0/FirstDotNetProject.genruntimeconfig.cache
+/Users/vansh/Downloads/FirstDotNetProject/obj/Debug/net10.0/ref/FirstDotNetProject.dll
