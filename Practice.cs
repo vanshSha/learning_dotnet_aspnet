@@ -44,11 +44,14 @@ public class Practice {
 
         // Lambada 
         LambadaExample le = new LambadaExample();
-        int result = le.Addition(12, 3);
-        Console.WriteLine(result);
+        // int result = le.Addition(12, 3);
+        // Console.WriteLine(result);
 
-        int length = le.getLength("Hello");
-        Console.WriteLine("String length "+ length);
+        // int length = le.getLength("Hello");
+        // Console.WriteLine("String length "+ length);
+
+
+        // Here I will demonstrate the example of 
 
     }
 
